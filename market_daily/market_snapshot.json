@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "equity": [
     {
       "symbol": "SPX",
@@ -54,10 +54,10 @@
     {
       "symbol": "USDJPY",
       "name": "USD/JPY",
-      "price": 160.45389849,
+      "price": 161.08789166,
       "change": 0.0,
       "change_pct": 0.0,
-      "last_refreshed": "2026-12-08 07:38:23"
+      "last_refreshed": "2026-12-09 06:14:49"
     }
   ]
 }
